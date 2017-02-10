@@ -12,3 +12,9 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.419.5503&rep=rep1&type=
 The reference source code is here.
 
 https://svn.csail.mit.edu/rrtstar/rrtstar-standalone/src/
+
+
+Alexander (Stereolabs) 
+Feb 8, 03:20 PST 
+Hi,
+The ZED SDK requires OpenCV 3.1, so you need to install it using the following tutorial : http://docs.opencv.org/3.1.0/d7/d9f/tutorial_linux_install.html
