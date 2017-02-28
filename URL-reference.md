@@ -23,6 +23,7 @@ http://esatjournals.net/ijret/2013v02/i09/IJRET20130209015.pdf
 VREP tutorial REF
 03: Path Planning with a Differential Drive Robot | V-Rep Tutorial 
 https://www.youtube.com/watch?v=OfpB87pRoUk
+http://www.edisondev.net/VREP/03PathPlanning
 
 
 
