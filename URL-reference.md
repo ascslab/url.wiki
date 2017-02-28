@@ -14,6 +14,11 @@ The reference source code is here.
 https://svn.csail.mit.edu/rrtstar/rrtstar-standalone/src/
 
 
+PATH PLANNING USING VREP
+http://esatjournals.net/ijret/2013v02/i09/IJRET20130209015.pdf
+
+
+
 Alexander (Stereolabs) 
 Feb 8, 03:20 PST 
 Hi,
