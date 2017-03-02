@@ -17,6 +17,12 @@ https://svn.csail.mit.edu/rrtstar/rrtstar-standalone/src/
 PATH PLANNING USING VREP
 http://esatjournals.net/ijret/2013v02/i09/IJRET20130209015.pdf
 
+OMPL primer guide
+http://ompl.kavrakilab.org/OMPL_Primer.pdf
+
+error compliation ompl
+https://bitbucket.org/ompl/ompl/issues/232/omplapp-cmake-issue
+
 
 
 
