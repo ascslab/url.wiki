@@ -33,6 +33,11 @@ Editing ompl.app environment
 https://bitbucket.org/ompl/ompl/issues/107/ompl-app-environment-editing
 
 
+ompl ros tutorial
+http://www.kavrakilab.org/iros2011/iros2011_ros_ompl_tutorial.pdf
+
+
+
 
 VREP tutorial REF
 03: Path Planning with a Differential Drive Robot | V-Rep Tutorial 
