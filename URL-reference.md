@@ -44,6 +44,10 @@ VREP tutorial REF
 https://www.youtube.com/watch?v=OfpB87pRoUk
 http://www.edisondev.net/VREP/03PathPlanning
 
+VREP old path planner source code
+https://github.com/aidyk/SGMP/blob/master/sourceCode/pathPlanning/NonHolonomicPathPlanning.cpp
+
+
 
 
 
