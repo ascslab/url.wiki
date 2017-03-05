@@ -48,6 +48,8 @@ VREP old path planner source code
 https://github.com/aidyk/SGMP/blob/master/sourceCode/pathPlanning/NonHolonomicPathPlanning.cpp
 
 
+MOVEIT BOOK
+https://books.google.com.sg/books?id=wY2RCwAAQBAJ&pg=PA21&lpg=PA21&dq=ompl_planning.yaml&source=bl&ots=Z07kGHUu_I&sig=lpzANCmJsScdBY-cYjpS2lwM62I&hl=en&sa=X&ved=0ahUKEwi2-fDb-L7SAhXMerwKHejuCegQ6AEIRTAH#v=onepage&q=ompl_planning.yaml&f=false
 
 
 
