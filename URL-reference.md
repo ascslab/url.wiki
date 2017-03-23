@@ -58,3 +58,8 @@ Alexander (Stereolabs)
 Feb 8, 03:20 PST 
 Hi,
 The ZED SDK requires OpenCV 3.1, so you need to install it using the following tutorial : http://docs.opencv.org/3.1.0/d7/d9f/tutorial_linux_install.html
+
+
+Relaxed AStar path planning paper
+Relaxed Dijkstra and A* with linear complexity for robot path planning problems in large-scale grid environments
+http://link.springer.com/article/10.1007/s00500-015-1750-1
